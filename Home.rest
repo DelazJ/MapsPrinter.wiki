@@ -16,13 +16,20 @@ Maps Printer est disponible sur le [dépôt officiel](http://plugins.qgis.org/pl
 
 Cliquez sur la version de l'extension qui vous intéresse et sur **Download**.
 
-Décompressez le fichier et copiez/collez le dossier MapsPrinter dans le dossier plugin de votre installation.
+Décompressez le fichier et copiez/collez le sous-dossier MapsPrinter dans le dossier plugin (\.qgis2\python\plugins\) de votre compte utilisateur.
+
+###Depuis le dépôt GitHub
+Le code source de Maps Printer est disponible sur [GitHub](https://github.com/DelazJ//MapsPrinter/).
+
+Recherchez la version du-e l'extension qui vous intéresse parmi les branches et une fois sélectionnée, Cliquez  sur **Download ZIP**.
+
+Décompressez le fichier, renommez le sous-dossier en MapsPrinter et copiez/collez-le dans le dossier plugin (\.qgis2\python\plugins\) de votre compte utilisateur.
 
 ##Utilisation de l'extension Maps Printer
 L'installation de l'extension Maps Printer ajoute dans le menu Extension un sous-menu qui contient un bouton pour lancer l'export des composeurs et un bouton pour accéder à l'aide. Une icône est également créée sur la barre d'outils Extensions.  
 Une fois que vous avez créé et paramétré vos composeurs d'impression et que vous souhaitez en imprimer certains, cliquez sur l'icône Maps Printer pour lancer l'extension. Une fenêtre s'ouvre.
 
-![La fenêtre Maps Printer](https://github.com/DelazJ/MapsPrinter/tree/En_Cours/icons/icon.png)
+![La fenêtre Maps Printer](https://github.com/DelazJ/MapsPrinter/blob/CustomProgressDialog/help/image/Interface_fr.png)
 
 ###Exporter les composeurs
 Maps Printer est une extension développée essentiellement pour faciliter l'export des composeurs vers les formats de fichier pdf ou image (jpg, jpeg, tif, tiff, png, ico...). Au centre de la fenêtre principale de Maps Printer, se trouve la liste des composeurs de votre projet. Si vous créez de nouveaux composeurs, cette liste peut être actualisée à l'aide du bouton **Mettre à jour**. 
