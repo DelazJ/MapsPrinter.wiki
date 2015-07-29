@@ -21,7 +21,7 @@ Décompressez le fichier et copiez/collez le sous-dossier MapsPrinter dans le do
 ###Depuis le dépôt GitHub
 Le code source de Maps Printer est disponible sur [GitHub](https://github.com/DelazJ//MapsPrinter/).
 
-Recherchez la version du-e l'extension qui vous intéresse parmi les branches et une fois sélectionnée, Cliquez  sur **Download ZIP**.
+Recherchez la version de l'extension qui vous intéresse parmi les Releases et une fois sélectionnée, téléchargez l'archive correspondante.
 
 Décompressez le fichier, renommez le sous-dossier en MapsPrinter et copiez/collez-le dans le dossier plugin (\.qgis2\python\plugins\) de votre compte utilisateur.
 
