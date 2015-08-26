@@ -34,7 +34,7 @@ Among the existing Releases, select the version you wish to install according to
 
 Unzip the file, rename the subfolder to **MapsPrinter** and copy/paste it into your user plugin folder (\\.qgis2\\python\\plugins\\).
 
-### Using Maps Printer plugin
+## Using Maps Printer plugin
 
 Installing Maps Printer plugin provides a sub-menu in Extension menu that contains an entry to launch the plugin and another one to reach this documentation. An icon is also added to the plugin's toolbar.  
 Once you have created and set at your convenience your print composers and wish to export some of them, just click on Maps Printer icon. The following dialog is opened.
@@ -43,7 +43,7 @@ Once you have created and set at your convenience your print composers and wish 
 
 Maps Printer's dialog
 
-## Exporting print composers
+### Exporting print composers
 
 Maps Printer's main aim is to make easier the export of print composers to pdf or image (jpg, jpeg, tif, png, ico...) file format. Launching Maps Printer opens a dialog with a frame listing all available print composers. An **Update** button helps to keep up to date this list when print composers are newly created or deleted.
 
@@ -54,11 +54,11 @@ To export your layouts :
 * Select a file format
 * and click on **Export** button.
 
-## Show or hide print composers
+### Show or hide print composers
 
 If you want to make changes in some of your print composers, you no longer need to open them one by one. Selecting them and right clicking opens a context menu from which the "Show" option will open all these print composers. Hiding many composers at once is alsopossible with the "Close" command.
 
-##Tips & Tricks
+### Tips & Tricks
 
 If a print composer is atlas enabled, Maps Printer will generate an atlas while exporting, according to the options set. If you just want to export the map, you should disable atlas generation before.
 
