@@ -1,14 +1,14 @@
-#Maps Printer's help
+# Maps Printer's help
 
 Even though multiple pages and atlas options have improved print composers usability and help enough to create many maps with few print composers in a project, you can still have many print composers in your project. And when comes the time to print or export them, it is not as fun as it could be. You indeed need to open each print composer, wait till it renders, fill the export options, wait till the export finishes to open the next composer. And so on...
 
 If you find this process long and somehow boring (and even if you do not), then Maps Printer plugin is designed for you. It offers an easy, simple and quicker way to export print composers to pdf or image (jpg, tif, png, bmp...) file format.
 
-##Installing
+## Installing
 
 There are many ways to install a QGIS plugin.
 
-###From QGIS Desktop
+### From QGIS Desktop
 
 This is the easiest option.
 
@@ -18,7 +18,7 @@ Do a research among all plugins with expression like *maps*, *print*, *composer*
 
 Select **Maps Printer** in the filtered results and click on **Install** button.
 
-###From QGIS plugins repository
+### From QGIS plugins repository
 
 Maps Printer is available in the QGIS [official plugins repository] (http://plugins.qgis.org/plugins/MapsPrinter/).
 
@@ -26,7 +26,7 @@ Select the version you wish to install according to your QGIS version and click 
 
 Unzip the file and copy/paste **MapsPrinter** subfolder into your user plugin folder (\\.qgis2\\python\\plugins\\).
 
-###From Maps Printer's repository
+### From Maps Printer's repository
 
 Maps Printer's code source is available on [Github] (https://github.com/DelazJ/MapsPrinter/).
 
